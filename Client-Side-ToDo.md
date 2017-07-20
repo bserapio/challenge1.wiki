@@ -1,7 +1,7 @@
 # ## Client Side Todo
 
 ### Bugs
-- [ ] There are a big Bug in client side on UserComponent. The bug makes that the form send twice and produce an error. This is fixed in my personal computer, but as we discuss , I can't upload the patch.
+- [x] There are a big Bug in client side on UserComponent. The bug makes that the form send twice and produce an error. This is fixed in my personal computer, but as we discuss , I can't upload the patch.
 
 
 ### Inprovements
