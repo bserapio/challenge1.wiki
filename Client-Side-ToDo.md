@@ -44,5 +44,7 @@ export function loginFail(loginError) {
 
 
 ```
+the second function is not necessary and can be removed and put the dispatch in the first one. this approach is good when the same dipatch can be used in different places.
+
 
 
