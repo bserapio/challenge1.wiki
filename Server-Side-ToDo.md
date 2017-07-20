@@ -1,7 +1,7 @@
 # TODO
 
 ## Server Side
-- [ ]  Add Sorting by default, to avoid xtrange behaviour.
+- [x]  Add Sorting by default, to avoid xtrange behaviour.
 
 - [ ] Create ACL to allow or disallow access or modifications.Reading ACL, the ACL must follow the follow table
 
