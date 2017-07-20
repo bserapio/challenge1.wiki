@@ -23,3 +23,6 @@ Level 5 : SuperAdmin
 
 * Add a Foreing key in client_meta will make the data more consistent.
 
+* Inprove error messages on validators and sequelize errors.( at the moment I pass the error to Json to the client)
+
+* Make errors 4xx more standard ( define best use of  403, 400,405,404,401)
