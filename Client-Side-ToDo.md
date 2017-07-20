@@ -133,4 +133,7 @@ static defaultProps = {
 ```
 Here there are a example. A Good option is store the result in component and then call only a one function that store the element in the state.
 
+* try to fix speed problems on render "Show all" with more than 2k rows
+
+
  
