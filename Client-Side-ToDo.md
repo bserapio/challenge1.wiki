@@ -19,7 +19,7 @@ shared/request.js
 
 - [ ] We're using AXIOS as async library. I've an interceptor to  capture 401 errors. Maybe is a good idea to control all the http errors here and use redux to populate the state.
 
-- [ ] Session management is stored in localstorage, and control there if the user is or not authenticated. This works with axios interceptor and log out the user when have 401
+- [x] Session management is stored in localstorage, and control there if the user is or not authenticated. This works with axios interceptor and log out the user when have 401
 
 - [ ] In actions, remove dispatch funtions and put the dispatch in the functions that need it 
 ```
@@ -88,7 +88,7 @@ static defaultProps = {
         clients: [],
     };
 ```
-- [ ] Client Component is quite huge. I think that is possible to reduce the complexity of the component make the updates in components and after pass the result to the one function that will "store the results"
+- [ x] Client Component is quite huge. I think that is possible to reduce the complexity of the component make the updates in components and after pass the result to the one function that will "store the results"
 
 **Component**
 ```
