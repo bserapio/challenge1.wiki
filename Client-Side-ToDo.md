@@ -88,7 +88,7 @@ static defaultProps = {
         clients: [],
     };
 ```
-- [ x] Client Component is quite huge. I think that is possible to reduce the complexity of the component make the updates in components and after pass the result to the one function that will "store the results"
+- [x] Client Component is quite huge. I think that is possible to reduce the complexity of the component make the updates in components and after pass the result to the one function that will "store the results"
 
 **Component**
 ```
