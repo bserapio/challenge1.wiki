@@ -88,3 +88,49 @@ static defaultProps = {
         clients: [],
     };
 ```
+* Client Component is quite huge. I think that is possible to reduce the complexity of the component make the updates in components and after pass the result to the one function that will "store the results"
+
+**Component**
+```
+    handleSelectLanguageChange = value => {
+        this.props.onLanguageUpdateChange(value);
+    };
+    handleSelectTypeChange = value => {
+        this.props.onTypeUpdateChange(value);
+    };
+
+    handleSelectUserChange = value => {
+        this.props.onUserUpdate(value);
+    };
+    handleUpdateExpire = value => {
+        this.props.OnUdateExpire(value.format('YYYY-MM-DD'));
+    }
+```
+
+**Container**
+```
+
+    handleUpateUserChange = value => {
+        const {editedRecord} = this.state;
+        editedRecord.ClientMetum.user_id = value;
+        this.setState({editedRecord});
+    }
+    handleSelectUpdateLanguageChange = value => {
+        const {editedRecord} = this.state;
+        editedRecord.lang = value;
+        this.setState({editedRecord});
+    };
+    handleSelectUpdateTypeChange = value => {
+        const {editedRecord} = this.state;
+        editedRecord.type = value;
+        this.setState({editedRecord});
+    };
+    handleUdateExpire = value => {
+        const {editedRecord} = this.state;
+        editedRecord.expireDate = value;
+        this.setState({editedRecord});
+    }
+```
+Here there are a example. A Good option is store the result in component and then call only a one function that store the element in the state.
+
+ 
