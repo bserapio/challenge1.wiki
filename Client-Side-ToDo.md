@@ -46,5 +46,45 @@ export function loginFail(loginError) {
 ```
 the second function is not necessary and can be removed and put the dispatch in the first one. this approach is good when the same dipatch can be used in different places.
 
+* Try to applicate DRY thechniques. For example in containers/home and  containers/client there are the same code
+```
+const stringOrder = (a, b) => {
+    {
+        const nameA = a.username.toUpperCase();
+        const nameB = b.username.toUpperCase();
 
 
+        if (nameA < nameB) {
+            return -1;
+        } else if (nameA > nameB) {
+            return 1;
+        }
+        return 0;
+    }
+};
+```
+This function must be moved to a utils.js file o similar , then will be accesible when imported and if it need to modify, only will be changed in one place.
+
+* Use the same to way access to props functions. Change  
+```
+this.props.actions.updateClient  
+```
+To 
+```
+const {actions} = this.props;
+actions.updateClient  
+
+```
+In some places are called using first method other the second. Second method are considered as best practices
+
+* Create this two method and fix it to fix issues with eslint
+```
+COMPONENT.propTypes = {
+  
+};
+
+static defaultProps = {
+        searchFilter: null,
+        clients: [],
+    };
+```
