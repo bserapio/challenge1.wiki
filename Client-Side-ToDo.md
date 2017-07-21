@@ -17,7 +17,7 @@ shared/request.js
 
 - [ ] Show correctly the errors when comes from server. At the moment only show an error and first error if come for sequelize. I need to correct this at the same time that in server side.
 
-- [ ] We're using AXIOS as async library. I've an interceptor to  capture 401 errors. Maybe is a good idea to control all the http errors here and use redux to populate the state.
+- [x] We're using AXIOS as async library. I've an interceptor to  capture 401 errors. Maybe is a good idea to control all the http errors here and use redux to populate the state.
 
 - [x] Session management is stored in localstorage, and control there if the user is or not authenticated. This works with axios interceptor and log out the user when have 401
 
@@ -46,7 +46,7 @@ export function loginFail(loginError) {
 ```
 the second function is not necessary and can be removed and put the dispatch in the first one. this approach is good when the same dipatch can be used in different places.
 
-- [ ] Try to applicate DRY thechniques. For example in containers/home and  containers/client there are the same code
+- [x] Try to applicate DRY thechniques. For example in containers/home and  containers/client there are the same code
 ```
 const stringOrder = (a, b) => {
     {
