@@ -5,7 +5,7 @@
 
 
 ### Inprovements
-
+- [x] Create routes for each boolean. Will be easy to check if the user have permission
 - [ ] Delete files that don't need it. For example in **services** folder there are some files that are not necessary. At the begining I try to split the endpoints in different files but at the end is easy to let all in one place ( there are few api calls)
 
 ```
