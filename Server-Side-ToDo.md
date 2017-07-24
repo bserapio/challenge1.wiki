@@ -3,7 +3,7 @@
 ## Server Side
 - [x]  Add Sorting by default, to avoid xtrange behaviour.
 
-- [ ] Create ACL to allow or disallow access or modifications.Reading ACL, the ACL must follow the follow table
+- [x] Create ACL to allow or disallow access or modifications.Reading ACL, the ACL must follow the follow table
 
 ```
 Level 0 : Guest 
@@ -14,7 +14,7 @@ Level 3 : Sales
 Level 4 : Admin
 Level 5 : SuperAdmin
 ```
-- [ ] Before update Check the resources to allow or not update some fields.
+- [x] Before update Check the resources to allow or not update some fields.
 
 - [x] I copy twice the config folder , I put it outside server but the client can't access outside SRC, then at the end I copy the config folder to SRC to.
 
